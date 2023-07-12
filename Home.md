@@ -1,1 +1,1 @@
-Welcome to the framework-note wiki!
+架构方面
